@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+agno
+psycopg
+sqlalchemy
+python-multipart
+pgvector
+pydantic
+pydantic-settings
